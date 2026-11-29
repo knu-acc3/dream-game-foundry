@@ -23,7 +23,7 @@ For GitHub Pages, publish this repository's root from `main`. The Connect integr
 
 ## Play and share
 
-Click inside the game for keyboard focus. The demo supports arrow keys/A-D or pointer dragging. Generated games are prompted to include keyboard, touch, instructions and restart. AI output can contain bugs; a complete HTML response is not a guarantee of game quality. Download & share produces one offline HTML wrapper containing the isolated game. Send that file to a friend; no account is needed to play. Reopen the site to restore the last generated game from this browser. Only the prompt and HTML are saved by this application. The official Connect component manages its token in sessionStorage.
+Click inside the game for keyboard focus. Moonboat supports arrow keys/A-D or pointer dragging. Ghost Garden is a second free handcrafted game with three solvable levels, keyboard/touch controls, restart and undo. Fullscreen expands either game. Generated games are prompted to include keyboard, touch, instructions and restart. AI output can contain bugs; a complete HTML response is not a guarantee of game quality. Download & share produces one offline HTML wrapper containing the isolated game. Send that file to a friend; no account is needed to play. The local arcade keeps the last four generated games; reopen a saved version without making another request. The previous single-game save is imported automatically. Only the prompt and HTML are saved by this application. The official Connect component manages its token in sessionStorage.
 
 ## Isolation
 
